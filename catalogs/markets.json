@@ -1,0 +1,12 @@
+[
+  {
+    "id": "Coffee_Shops",
+    "name": "Coffee Shops",
+    "annualSize": 25000000
+  },
+  {
+    "id": "Mobile_Games",
+    "name": "Mobile Games",
+    "annualSize": 80000000
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Associate_Arts",
+    "name": "Associate of Arts",
+    "years": 2,
+    "tuitionPerYear": 8000
+  },
+  {
+    "id": "Bachelor_CS",
+    "name": "Bachelor of Computer Science",
+    "years": 4,
+    "tuitionPerYear": 17000
+  },
+  {
+    "id": "Bachelor_Business",
+    "name": "Bachelor of Business Administration",
+    "years": 4,
+    "tuitionPerYear": 15000
+  },
+  {
+    "id": "Masters_MBA",
+    "name": "MBA",
+    "years": 2,
+    "tuitionPerYear": 22000
+  }
+]

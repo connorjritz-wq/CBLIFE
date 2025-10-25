@@ -1,0 +1,25 @@
+[
+  {
+    "id": "uni_offer",
+    "title": "University Offer",
+    "blurb": "You receive an acceptance letter.",
+    "requirements": {
+      "minAge": 17,
+      "maxAge": 22
+    },
+    "choices": [
+      {
+        "text": "Attend",
+        "effect": {
+          "debt": 15000
+        }
+      },
+      {
+        "text": "Decline",
+        "effect": {
+          "happiness": -1
+        }
+      }
+    ]
+  }
+]

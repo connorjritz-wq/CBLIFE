@@ -1,0 +1,12 @@
+[
+  {
+    "id": "Retail_Assoc",
+    "title": "Retail Associate",
+    "salary": 28000
+  },
+  {
+    "id": "Software_Dev",
+    "title": "Junior Software Dev",
+    "salary": 78000
+  }
+]

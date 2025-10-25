@@ -1,0 +1,16 @@
+[
+  {
+    "id": "Honda_Civic",
+    "make": "Honda",
+    "model": "Civic",
+    "price": 22000,
+    "upkeep": 900
+  },
+  {
+    "id": "Tesla_Model3",
+    "make": "Tesla",
+    "model": "Model 3",
+    "price": 42000,
+    "upkeep": 700
+  }
+]

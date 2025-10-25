@@ -1,0 +1,14 @@
+[
+  {
+    "id": "House_Starter",
+    "type": "Starter House",
+    "price": 180000,
+    "upkeep": 2500
+  },
+  {
+    "id": "Condo_City",
+    "type": "City Condo",
+    "price": 420000,
+    "upkeep": 5000
+  }
+]
